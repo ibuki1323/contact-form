@@ -1,0 +1,248 @@
+
+/* =========================
+   全体設定
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 50px 20px;
+    background-color: #f2f5fa;
+    color: #333;
+    font-family: "Noto Sans JP", "Meiryo", sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+
+/* =========================
+   フォーム全体
+========================= */
+
+body > form {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px 45px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* =========================
+   見出し
+========================= */
+
+h1 {
+    margin: 0 0 35px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e8edf5;
+    color: #294c70;
+    font-size: 25px;
+    text-align: center;
+}
+
+/* =========================
+   項目名
+========================= */
+
+p {
+    margin: 22px 0 10px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* =========================
+   テキスト入力欄
+========================= */
+
+input[type="text"],
+input[type="email"] {
+    display: block;
+    width: 100%;
+    height: 46px;
+    margin-top: 10px;
+    padding: 10px 14px;
+    border: 1px solid #d5dce7;
+    border-radius: 7px;
+    background-color: #fff;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #4b8bc5;
+    box-shadow: 0 0 0 3px rgba(75, 139, 197, 0.12);
+}
+
+/* =========================
+   ラジオボタン・チェックボックス
+========================= */
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 6px;
+    accent-color: #397db8;
+    cursor: pointer;
+}
+
+label {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 15px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+/* =========================
+   セレクトボックス
+========================= */
+
+select {
+    width: 100%;
+    height: 46px;
+    margin-bottom: 15px;
+    padding: 10px 14px;
+    border: 1px solid #d5dce7;
+    border-radius: 7px;
+    background-color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* =========================
+   テキストエリア
+========================= */
+
+textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 13px 14px;
+    border: 1px solid #d5dce7;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+}
+
+/* =========================
+   ボタン
+========================= */
+
+button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #397db8;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background-color: #286497;
+    box-shadow: 0 4px 10px rgba(57, 125, 184, 0.2);
+}
+
+/* =========================
+   確認画面・完了画面
+========================= */
+
+/* 確認画面の各項目 */
+body > form > p {
+    margin: 0 0 15px;
+    padding: 15px 18px;
+    border-radius: 7px;
+    background-color: #f4f7fb;
+    color: #333;
+    font-weight: normal;
+    overflow-wrap: anywhere;
+}
+
+/* 確認画面のメッセージ */
+body > form > p[style] {
+    white-space: pre-wrap;
+    line-height: 1.8;
+}
+
+/* hidden以外の入力欄への影響を防ぐ */
+input[type="hidden"] {
+    display: none;
+}
+
+/* =========================
+   完了画面
+========================= */
+
+body > h1 {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    padding: 35px;
+    border: none;
+    border-radius: 15px;
+    background-color: #fff;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+body > p {
+    max-width: 650px;
+    margin: 12px auto;
+    padding: 15px 20px;
+    border-radius: 7px;
+    background-color: #fff;
+    font-weight: normal;
+    overflow-wrap: anywhere;
+}
+
+/* 戻るリンク */
+a {
+    display: block;
+    max-width: 650px;
+    margin: 25px auto;
+    color: #397db8;
+    text-align: center;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   スマートフォン対応
+========================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    body > form {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    label {
+        margin-right: 10px;
+    }
+
+    body > h1 {
+        padding: 25px 15px;
+    }
+}

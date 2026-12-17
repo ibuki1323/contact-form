@@ -7,11 +7,13 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<title>確認画面</title>
+	<meta charset="UTF-8">
+	<title>確認画面</title>
+	<link rel="stylesheet" href="${pageContext.request.contextPath}/css/contact.css">
 </head>
 <body>
 	<form action="${pageContext.request.contextPath}/contact/thanks" method="post">
+		<h1>お問い合わせ内容の確認</h1>
 		<p>${onamae}</p>
 		<p>${mail_address}</p>
 		<p>${sex}</p>
