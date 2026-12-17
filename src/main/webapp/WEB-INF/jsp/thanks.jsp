@@ -7,10 +7,12 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<title>完了画面</title>
+	<meta charset="UTF-8">
+	<title>完了画面</title>
+	<link rel="stylesheet" href="${pageContext.request.contextPath}/css/contact.css">
 </head>
 <body>
+	<h1>お問い合わせが完了しました</h1>
 	<p>${onamae}</p>
 		<p>${mail_address}</p>
 		<p>${sex}</p>
